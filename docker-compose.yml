@@ -1,0 +1,16 @@
+version: "3.9"
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: phonebook-mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: phonebook
+      MYSQL_USER: phoneuser
+      MYSQL_PASSWORD: phonepass
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./mysql_data:/var/lib/mysql          # persistent MySQL data
+      - ./migration:/docker-entrypoint-initdb.d  # your SQL migration scripts
