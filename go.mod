@@ -1,4 +1,4 @@
-module phonebook
+module github.com/margajamichaellawrence/dingoPhoneBook
 
 go 1.25.3
 

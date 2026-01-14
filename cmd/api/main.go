@@ -3,11 +3,10 @@ package main
 import (
 	"log"
 
-	"phonebook/di/dic/dic"
-	"phonebook/internal/api"
-
 	_ "github.com/go-sql-driver/mysql"
 	"github.com/gofiber/fiber/v2"
+	"github.com/margajamichaellawrence/dingoPhoneBook/di/dic/dic"
+	"github.com/margajamichaellawrence/dingoPhoneBook/internal/api"
 )
 
 func main() {

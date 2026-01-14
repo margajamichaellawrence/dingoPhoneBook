@@ -3,8 +3,8 @@ package service
 import (
 	"context"
 
-	"phonebook/internal/db/models"
-	"phonebook/internal/repository"
+	"github.com/margajamichaellawrence/dingoPhoneBook/internal/db/models"
+	"github.com/margajamichaellawrence/dingoPhoneBook/internal/repository"
 )
 
 type ContactService interface {

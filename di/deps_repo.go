@@ -2,8 +2,8 @@ package di
 
 import (
 	"database/sql"
-	"phonebook/internal/repository"
 
+	"github.com/margajamichaellawrence/dingoPhoneBook/internal/repository"
 	"github.com/sarulabs/dingo/v4"
 )
 

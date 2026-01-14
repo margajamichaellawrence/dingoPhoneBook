@@ -1,9 +1,8 @@
 package di
 
 import (
-	"phonebook/internal/api"
-	"phonebook/internal/service"
-
+	"github.com/margajamichaellawrence/dingoPhoneBook/internal/api"
+	"github.com/margajamichaellawrence/dingoPhoneBook/internal/service"
 	"github.com/sarulabs/dingo/v4"
 )
 

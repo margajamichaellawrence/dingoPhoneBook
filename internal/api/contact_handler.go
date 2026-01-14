@@ -3,8 +3,8 @@ package api
 import (
 	"context"
 	"github.com/gofiber/fiber/v2"
-	"phonebook/internal/db/models"
-	"phonebook/internal/service"
+	"github.com/margajamichaellawrence/dingoPhoneBook/internal/db/models"
+	"github.com/margajamichaellawrence/dingoPhoneBook/internal/service"
 )
 
 type ContactHandler struct {

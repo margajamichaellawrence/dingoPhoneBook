@@ -2,10 +2,8 @@ package repository
 
 import (
 	"context"
-
-	models "phonebook/internal/db/models"
-
 	"github.com/aarondl/sqlboiler/v4/boil"
+	"github.com/margajamichaellawrence/dingoPhoneBook/internal/db/models"
 )
 
 type ContactRepository interface {

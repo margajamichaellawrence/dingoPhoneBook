@@ -1,10 +1,10 @@
 package main
 
 import (
+	"github.com/margajamichaellawrence/dingoPhoneBook/di"
 	"github.com/sarulabs/dingo/v4"
 	"log"
 	"os"
-	"phonebook/di"
 )
 
 func main() {

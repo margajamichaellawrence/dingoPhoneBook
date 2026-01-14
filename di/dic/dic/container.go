@@ -8,12 +8,13 @@ import (
 	"github.com/sarulabs/di/v2"
 	"github.com/sarulabs/dingo/v4"
 
-	providerPkg "phonebook/di"
+	providerPkg "github.com/margajamichaellawrence/dingoPhoneBook/di"
 
 	sql "database/sql"
-	api "phonebook/internal/api"
-	repository "phonebook/internal/repository"
-	service "phonebook/internal/service"
+
+	api "github.com/margajamichaellawrence/dingoPhoneBook/internal/api"
+	repository "github.com/margajamichaellawrence/dingoPhoneBook/internal/repository"
+	service "github.com/margajamichaellawrence/dingoPhoneBook/internal/service"
 )
 
 // C retrieves a Container from an interface.
@@ -59,7 +60,7 @@ func NewBuilder(scopes ...string) (*builder, error) {
 	}
 	provider := &providerPkg.Provider{}
 	if err := provider.Load(); err != nil {
-		return nil, fmt.Errorf("could not load definitions with the Provider (Provider from phonebook/di): %v", err)
+		return nil, fmt.Errorf("could not load definitions with the Provider (Provider from github.com/margajamichaellawrence/dingoPhoneBook/di): %v", err)
 	}
 	for _, d := range getDiDefs(provider) {
 		if err := b.Add(d); err != nil {

@@ -7,9 +7,10 @@ import (
 	"github.com/sarulabs/dingo/v4"
 
 	sql "database/sql"
-	api "phonebook/internal/api"
-	repository "phonebook/internal/repository"
-	service "phonebook/internal/service"
+
+	api "github.com/margajamichaellawrence/dingoPhoneBook/internal/api"
+	repository "github.com/margajamichaellawrence/dingoPhoneBook/internal/repository"
+	service "github.com/margajamichaellawrence/dingoPhoneBook/internal/service"
 )
 
 func getDiDefs(provider dingo.Provider) []di.Def {
